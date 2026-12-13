@@ -1,0 +1,21 @@
+{
+  "name": "chapter1",
+  "seed": 1336,
+  "gridSize": 256,
+  "worldSize": 1024.0,
+  "seaLevel": 0.0,
+  "maxDepth": 30.0,
+  "maxHeight": 120.0,
+  "islandRadius": 0.8,
+  "coastNoise": 0.35,
+  "noiseScale": 3.0,
+  "octaves": 5,
+  "ridgeWeight": 0.4,
+  "warpStrength": 0.25,
+  "lowlandCurve": 1.6,
+  "erosionDroplets": 60000,
+  "smoothPasses": 6,
+  "smoothStrength": 0.7,
+  "cliffSlope": 1.2,
+  "rockSlope": 0.39
+}
